@@ -1,11 +1,15 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/dumpster-gang/)
 
 # Dumpster Gang - Polie's Heist Board Mod Menu v1.0 [EN / RU], Cheat Engine Table (.CT) & Starter Save
 
 In-game kraft clipboard overlay (`winhttp.dll`), standalone UE 5.8 Cheat Engine table (`.CT`, +10), and Free Start Starter Save verified on Steam build `27058657` (`v1.0.0 (7138)`). Toggle the board with `F1`, `F2`, or gamepad `L3 + R3`, switch `EN / RU` and `80% / 100% / 125%` scale on the fly, and press `Alt+0` to restore all modified values. All packages and updates are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is voluntary.
 
-Downloads in [GitHub Releases](https://github.com/neoru-droid/dumpster-gang-mod-ru/releases/latest):
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/dumpster-gang/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/dumpster-gang-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/e709e74e-2654-42f8-a34e-31eda3700cc8)
+
+Included packages:
 - **Mod Menu (`Dumpster-Gang-ModMenu-v1.0.zip`)**: bilingual `EN / RU` overlay with live Catcher Attention dial, 6-hat wardrobe, and Steam Deck 80% auto-scale.
 - **Cheat Engine Table (`DumpsterGang_CheatTable_v1.0.zip`, `DumpsterGang_RU_EN_v1.0.CT`, `DumpsterGang_v1.0.CT`)**: +10 reversible UE 5.8 reflection scripts for Cheat Engine `7.5+`.
 - **Starter Save (`Dumpster-Gang-Save-FreeStart-v1.0.zip`)**: Free Start Hideout save with all ability hats, cosmetics, furniture, 50,000 garbage currency, and 50 vouchers (all heist crowns and challenges untouched).
@@ -74,7 +78,6 @@ Open `DumpsterGang_v1.0.CT` (English) or `DumpsterGang_RU_EN_v1.0.CT` (bilingual
 
 - [GitHub Releases](https://github.com/neoru-droid/dumpster-gang-mod-ru/releases/latest)
 - [Game page with demo video and screenshots](https://neoru-droid.github.io/en/games/dumpster-gang/)
-- [Telegram @neoru_droid (updates and patch fixes)](https://t.me/neoru_droid)
 - [Boosty (voluntary support)](https://boosty.to/cd_tixo)
 
 Author: **neoru-droid**
@@ -88,7 +91,9 @@ Author: **neoru-droid**
 
 Сделал для Dumpster Gang внутриигровой планшет-досье Поли (`winhttp.dll`), отдельную таблицу Cheat Engine (`.CT`, +10) и стартовое сохранение «Свободный старт» под билд Steam `27058657` (`v1.0.0 (7138)`). Меню открывается по `F1`, `F2` или `L3 + R3` на геймпаде, язык (`RU / EN`) и масштаб (`80% / 100% / 125%`) переключаются прямо в шапке, а `Alt+0` сбрасывает все активные режимы. Все файлы открыты сразу для всех, поддержка на [Boosty](https://boosty.to/cd_tixo) добровольная.
 
-Все файлы лежат в [GitHub Releases](https://github.com/neoru-droid/dumpster-gang-mod-ru/releases/latest).
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/dumpster-gang/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/dumpster-gang-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/e709e74e-2654-42f8-a34e-31eda3700cc8) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Планшет-досье Поли v1.0 - Контроль Ловца и шкала тревоги](docs/screenshots/tab0_catcher_ru.png)
 
