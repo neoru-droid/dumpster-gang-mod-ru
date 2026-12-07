@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru)
+[Русский ↓](#user-content-ru)
 
 # Dumpster Gang - Polie's Heist Board Mod Menu v1.0 [EN / RU], Cheat Engine Table (.CT) & Starter Save
 
@@ -82,7 +82,7 @@ Author: **neoru-droid**
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Dumpster Gang - Мод-меню «Планшет-досье Поли» v1.0 [EN / RU], таблица .CT и стартовое сохранение
 
