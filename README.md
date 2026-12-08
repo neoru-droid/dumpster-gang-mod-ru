@@ -1,7 +1,7 @@
 <!-- NEORU_EN_START -->
 [Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/dumpster-gang/)
 
-# Dumpster Gang - Polie's Heist Board Mod Menu v1.0 [EN / RU], Cheat Engine Table (.CT) & Starter Save
+# Dumpster Gang - Polie's Heist Board Mod Menu v1.0.1 [EN / RU], Cheat Engine Table (.CT) & Starter Save
 
 In-game kraft clipboard overlay (`winhttp.dll`), standalone UE 5.8 Cheat Engine table (`.CT`, +10), and Free Start Starter Save verified on Steam build `27058657` (`v1.0.0 (7138)`). Toggle the board with `F1`, `F2`, or gamepad `L3 + R3`, switch `EN / RU` and `80% / 100% / 125%` scale on the fly, and press `Alt+0` to restore all modified values. All packages and updates are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is voluntary.
 
@@ -10,7 +10,7 @@ In-game kraft clipboard overlay (`winhttp.dll`), standalone UE 5.8 Cheat Engine 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/dumpster-gang-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/e709e74e-2654-42f8-a34e-31eda3700cc8)
 
 Included packages:
-- **Mod Menu (`Dumpster-Gang-ModMenu-v1.0.zip`)**: bilingual `EN / RU` overlay with live Catcher Attention dial, 6-hat wardrobe, and Steam Deck 80% auto-scale.
+- **Mod Menu (`Dumpster-Gang-ModMenu-v1.0.1.zip`)**: bilingual `EN / RU` overlay with live Catcher Attention dial, 6-hat wardrobe, and Steam Deck 80% auto-scale.
 - **Cheat Engine Table (`DumpsterGang_CheatTable_v1.0.zip`, `DumpsterGang_RU_EN_v1.0.CT`, `DumpsterGang_v1.0.CT`)**: +10 reversible UE 5.8 reflection scripts for Cheat Engine `7.5+`.
 - **Starter Save (`Dumpster-Gang-Save-FreeStart-v1.0.zip`)**: Free Start Hideout save with all ability hats, cosmetics, furniture, 50,000 garbage currency, and 50 vouchers (all heist crowns and challenges untouched).
 
@@ -43,7 +43,7 @@ Included packages:
 
 ### Mod Menu (Windows)
 1. Close Dumpster Gang.
-2. Download `Dumpster-Gang-ModMenu-v1.0.zip` from [GitHub Releases](https://github.com/neoru-droid/dumpster-gang-mod-ru/releases/latest).
+2. Download `Dumpster-Gang-ModMenu-v1.0.1.zip` from [GitHub Releases](https://github.com/neoru-droid/dumpster-gang-mod-ru/releases/latest).
 3. Extract the `RaccoonGame` folder into the game root directory so `RaccoonGame/Binaries/Win64/winhttp.dll` sits next to `RaccoonGame-Win64-Shipping.exe`.
 4. Launch the game and press `F1`, `F2`, or `L3 + R3`. To remove, delete `winhttp.dll` and `dumpster_gang_mod.ini`.
 
@@ -67,8 +67,8 @@ Open `DumpsterGang_v1.0.CT` (English) or `DumpsterGang_RU_EN_v1.0.CT` (bilingual
 
 | File | Result | SHA-256 | Report |
 | :--- | :---: | :--- | :--- |
-| `Dumpster-Gang-ModMenu-v1.0.zip` | 0 / 67 | `691c48398ab38ce458f838725675c505ebba72f5836a1a9598013307bd172d83` | [Open](https://www.virustotal.com/gui/file/691c48398ab38ce458f838725675c505ebba72f5836a1a9598013307bd172d83) |
-| `winhttp.dll` (inside ZIP) | 0 / 69 | `9a7df845e30258106b94e9842a1c15ac12607ec3eda3de942acbeda3d502d72f` | [Open](https://www.virustotal.com/gui/file/9a7df845e30258106b94e9842a1c15ac12607ec3eda3de942acbeda3d502d72f) |
+| `Dumpster-Gang-ModMenu-v1.0.1.zip` | 0 / 67 | `9189a1da75eae77d4a42f9c320b680459e1e96aa44fc20be7a0b67d9a0c55ebf` | [Open](https://www.virustotal.com/gui/file/9189a1da75eae77d4a42f9c320b680459e1e96aa44fc20be7a0b67d9a0c55ebf) |
+| `winhttp.dll` (inside ZIP) | 0 / 69 | `4d54a03aafb30b6ac5a506f863910bbe38a89f8144d739bb80c0a3142c866639` | [Open](https://www.virustotal.com/gui/file/4d54a03aafb30b6ac5a506f863910bbe38a89f8144d739bb80c0a3142c866639) |
 | `DumpsterGang_CheatTable_v1.0.zip` | 0 / 63 | `dee274c0379ff0cb92cc77e98913fb8bf5f2c7cce8a5e2d4e05e4c6496099879` | [Open](https://www.virustotal.com/gui/file/dee274c0379ff0cb92cc77e98913fb8bf5f2c7cce8a5e2d4e05e4c6496099879) |
 | `DumpsterGang_RU_EN_v1.0.CT` | 0 / 61 | `34f0c19c366a98793e9b41729c585b75335d31653e893ffaf97d1d2f2bb8346d` | [Open](https://www.virustotal.com/gui/file/34f0c19c366a98793e9b41729c585b75335d31653e893ffaf97d1d2f2bb8346d) |
 | `DumpsterGang_v1.0.CT` | 0 / 60 | `bcccfdcb640ddd7a571b3fe28f2e869c2e5f142d4e8471f9f7f376d6333aa3de` | [Open](https://www.virustotal.com/gui/file/bcccfdcb640ddd7a571b3fe28f2e869c2e5f142d4e8471f9f7f376d6333aa3de) |
@@ -87,7 +87,7 @@ Author: **neoru-droid**
 
 <a id="user-content-ru"></a>
 
-# Dumpster Gang - Мод-меню «Планшет-досье Поли» v1.0 [EN / RU], таблица .CT и стартовое сохранение
+# Dumpster Gang - Мод-меню «Планшет-досье Поли» v1.0.1 [EN / RU], таблица .CT и стартовое сохранение
 
 Сделал для Dumpster Gang внутриигровой планшет-досье Поли (`winhttp.dll`), отдельную таблицу Cheat Engine (`.CT`, +10) и стартовое сохранение «Свободный старт» под билд Steam `27058657` (`v1.0.0 (7138)`). Меню открывается по `F1`, `F2` или `L3 + R3` на геймпаде, язык (`RU / EN`) и масштаб (`80% / 100% / 125%`) переключаются прямо в шапке, а `Alt+0` сбрасывает все активные режимы. Все файлы открыты сразу для всех, поддержка на [Boosty](https://boosty.to/cd_tixo) добровольная.
 
@@ -124,7 +124,7 @@ Author: **neoru-droid**
 
 ### Мод-меню (Windows)
 1. Закрой Dumpster Gang.
-2. Скачай `Dumpster-Gang-ModMenu-v1.0.zip` из [GitHub Releases](https://github.com/neoru-droid/dumpster-gang-mod-ru/releases/latest).
+2. Скачай `Dumpster-Gang-ModMenu-v1.0.1.zip` из [GitHub Releases](https://github.com/neoru-droid/dumpster-gang-mod-ru/releases/latest).
 3. Распакуй папку `RaccoonGame` в корень игры, чтобы файл `RaccoonGame/Binaries/Win64/winhttp.dll` оказался рядом с `RaccoonGame-Win64-Shipping.exe`.
 4. Запусти игру и нажми `F1`, `F2` или `L3 + R3`. Для удаления достаточно убрать `winhttp.dll` и `dumpster_gang_mod.ini`.
 
