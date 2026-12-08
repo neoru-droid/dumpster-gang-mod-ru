@@ -11,7 +11,7 @@ Mirror: [GitHub Releases](https://github.com/neoru-droid/dumpster-gang-mod-ru/re
 
 Included packages:
 - **Mod Menu (`Dumpster-Gang-ModMenu-v1.0.1.zip`)**: bilingual `EN / RU` overlay with live Catcher Attention dial, 6-hat wardrobe, and Steam Deck 80% auto-scale.
-- **Cheat Engine Table (`DumpsterGang_CheatTable_v1.0.zip`, `DumpsterGang_RU_EN_v1.0.CT`, `DumpsterGang_v1.0.CT`)**: +10 reversible UE 5.8 reflection scripts for Cheat Engine `7.5+`.
+- **Cheat Engine Table (`DumpsterGang_CheatTable_v1.0.1.zip`, `DumpsterGang_RU_EN_v1.0.1.CT`, `DumpsterGang_v1.0.CT`)**: +10 reversible UE 5.8 reflection scripts for Cheat Engine `7.5+`.
 - **Starter Save (`Dumpster-Gang-Save-FreeStart-v1.0.zip`)**: Free Start Hideout save with all ability hats, cosmetics, furniture, 50,000 garbage currency, and 50 vouchers (all heist crowns and challenges untouched).
 
 ![Polie's Heist Board v1.0 - Catcher & Live Attention Dial](docs/screenshots/tab0_catcher_en.png)
@@ -55,7 +55,7 @@ Included packages:
    ```
 
 ### Cheat Engine Table (.CT)
-Open `DumpsterGang_v1.0.CT` (English) or `DumpsterGang_RU_EN_v1.0.CT` (bilingual) in Cheat Engine `7.5+`, attach to `RaccoonGame-Win64-Shipping.exe` after loading into the Hideout or a mission, and toggle the options you want.
+Open `DumpsterGang_v1.0.CT` (English) or `DumpsterGang_RU_EN_v1.0.1.CT` (bilingual) in Cheat Engine `7.5+`, attach to `RaccoonGame-Win64-Shipping.exe` after loading into the Hideout or a mission, and toggle the options you want.
 
 ### Free Start Starter Save
 1. Close Dumpster Gang and temporarily disable Steam Cloud for the game.
@@ -67,10 +67,10 @@ Open `DumpsterGang_v1.0.CT` (English) or `DumpsterGang_RU_EN_v1.0.CT` (bilingual
 
 | File | Result | SHA-256 | Report |
 | :--- | :---: | :--- | :--- |
-| `Dumpster-Gang-ModMenu-v1.0.1.zip` | 0 / 67 | `9189a1da75eae77d4a42f9c320b680459e1e96aa44fc20be7a0b67d9a0c55ebf` | [Open](https://www.virustotal.com/gui/file/9189a1da75eae77d4a42f9c320b680459e1e96aa44fc20be7a0b67d9a0c55ebf) |
-| `winhttp.dll` (inside ZIP) | 0 / 69 | `4d54a03aafb30b6ac5a506f863910bbe38a89f8144d739bb80c0a3142c866639` | [Open](https://www.virustotal.com/gui/file/4d54a03aafb30b6ac5a506f863910bbe38a89f8144d739bb80c0a3142c866639) |
-| `DumpsterGang_CheatTable_v1.0.zip` | 0 / 63 | `dee274c0379ff0cb92cc77e98913fb8bf5f2c7cce8a5e2d4e05e4c6496099879` | [Open](https://www.virustotal.com/gui/file/dee274c0379ff0cb92cc77e98913fb8bf5f2c7cce8a5e2d4e05e4c6496099879) |
-| `DumpsterGang_RU_EN_v1.0.CT` | 0 / 61 | `34f0c19c366a98793e9b41729c585b75335d31653e893ffaf97d1d2f2bb8346d` | [Open](https://www.virustotal.com/gui/file/34f0c19c366a98793e9b41729c585b75335d31653e893ffaf97d1d2f2bb8346d) |
+| `Dumpster-Gang-ModMenu-v1.0.1.zip` | 0 / 67 | `311c570cdde02fa0f3059b2ffb51585066f9c3136e21f2012c74e8db796ba8a2` | [Open](https://www.virustotal.com/gui/file/311c570cdde02fa0f3059b2ffb51585066f9c3136e21f2012c74e8db796ba8a2) |
+| `winhttp.dll` (inside ZIP) | 0 / 69 | `e48d85959e20f5cb8644f1feef1aaa6a7e2d417e02cc8a595f75ae177354f9c6` | [Open](https://www.virustotal.com/gui/file/e48d85959e20f5cb8644f1feef1aaa6a7e2d417e02cc8a595f75ae177354f9c6) |
+| `DumpsterGang_CheatTable_v1.0.1.zip` | 0 / 57 | `7a994c6801178b85da97783aee2247033b2feed258c6ae3a495b075a389777fa` | [Open](https://www.virustotal.com/gui/file/7a994c6801178b85da97783aee2247033b2feed258c6ae3a495b075a389777fa) |
+| `DumpsterGang_RU_EN_v1.0.1.CT` | 0 / 61 | `a8e426375c03e0438d9de4d8bdd9e92b7d1ff05a2eeafc186f52d826c9fd256b` | [Open](https://www.virustotal.com/gui/file/a8e426375c03e0438d9de4d8bdd9e92b7d1ff05a2eeafc186f52d826c9fd256b) |
 | `DumpsterGang_v1.0.CT` | 0 / 60 | `bcccfdcb640ddd7a571b3fe28f2e869c2e5f142d4e8471f9f7f376d6333aa3de` | [Open](https://www.virustotal.com/gui/file/bcccfdcb640ddd7a571b3fe28f2e869c2e5f142d4e8471f9f7f376d6333aa3de) |
 | `Dumpster-Gang-Save-FreeStart-v1.0.zip` | 0 / 64 | `619eb928387cdc7a0fba3eef687a20a17e83357e361c7ce186bca70b78024787` | [Open](https://www.virustotal.com/gui/file/619eb928387cdc7a0fba3eef687a20a17e83357e361c7ce186bca70b78024787) |
 
@@ -136,7 +136,7 @@ Author: **neoru-droid**
    ```
 
 ### Таблица Cheat Engine (.CT)
-Открой `DumpsterGang_RU_EN_v1.0.CT` в Cheat Engine `7.5+`, выбери процесс `RaccoonGame-Win64-Shipping.exe` после загрузки Убежища или миссии и отмечай нужные пункты.
+Открой `DumpsterGang_RU_EN_v1.0.1.CT` в Cheat Engine `7.5+`, выбери процесс `RaccoonGame-Win64-Shipping.exe` после загрузки Убежища или миссии и отмечай нужные пункты.
 
 ### Стартовое сохранение
 1. Закрой Dumpster Gang и на время отключи Steam Cloud в свойствах игры в Steam.
