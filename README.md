@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/dumpster-gang/)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.com/en/games/dumpster-gang/)
 
 # Dumpster Gang - Polie's Heist Board Mod Menu v1.0.1 [EN / RU], Cheat Engine Table (.CT) & Starter Save
 
 In-game kraft clipboard overlay (`winhttp.dll`), standalone UE 5.8 Cheat Engine table (`.CT`, +10), and Free Start Starter Save verified on Steam build `27058657` (`v1.0.0 (7138)`). Toggle the board with `F1`, `F2`, or gamepad `L3 + R3`, switch `EN / RU` and `80% / 100% / 125%` scale on the fly, and press `Alt+0` to restore all modified values. All packages and updates are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is voluntary.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/dumpster-gang/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/en/games/dumpster-gang/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/dumpster-gang-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/e709e74e-2654-42f8-a34e-31eda3700cc8)
 
@@ -77,7 +77,7 @@ Open `DumpsterGang_v1.0.CT` (English) or `DumpsterGang_RU_EN_v1.0.1.CT` (bilingu
 ## Links
 
 - [GitHub Releases](https://github.com/neoru-droid/dumpster-gang-mod-ru/releases/latest)
-- [Game page with demo video and screenshots](https://neoru-droid.github.io/en/games/dumpster-gang/)
+- [Game page with demo video and screenshots](https://neoru-droid.com/en/games/dumpster-gang/)
 - [Boosty (voluntary support)](https://boosty.to/cd_tixo)
 
 Author: **neoru-droid**
@@ -91,7 +91,7 @@ Author: **neoru-droid**
 
 Сделал для Dumpster Gang внутриигровой планшет-досье Поли (`winhttp.dll`), отдельную таблицу Cheat Engine (`.CT`, +10) и стартовое сохранение «Свободный старт» под билд Steam `27058657` (`v1.0.0 (7138)`). Меню открывается по `F1`, `F2` или `L3 + R3` на геймпаде, язык (`RU / EN`) и масштаб (`80% / 100% / 125%`) переключаются прямо в шапке, а `Alt+0` сбрасывает все активные режимы. Все файлы открыты сразу для всех, поддержка на [Boosty](https://boosty.to/cd_tixo) добровольная.
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/dumpster-gang/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/dumpster-gang/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/dumpster-gang-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/e709e74e-2654-42f8-a34e-31eda3700cc8) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -147,7 +147,7 @@ Author: **neoru-droid**
 ## Ссылки
 
 - [Скачать в GitHub Releases](https://github.com/neoru-droid/dumpster-gang-mod-ru/releases/latest)
-- [Страница игры с видео-демо и скриншотами](https://neoru-droid.github.io/games/dumpster-gang/)
+- [Страница игры с видео-демо и скриншотами](https://neoru-droid.com/games/dumpster-gang/)
 - [Telegram @neoru_droid - обновления и фиксы под патчи](https://t.me/neoru_droid)
 - [Поддержать проект на Boosty (добровольно)](https://boosty.to/cd_tixo)
 
